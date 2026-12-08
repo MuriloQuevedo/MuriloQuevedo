@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Murilo Quevedo · Engenharia da Computação na FACENS · back-end com Java em formação" width="100%">
+<img src="assets/banner-2026.svg" alt="Murilo Quevedo · Engenharia da Computação na FACENS · back-end com Java em formação" width="100%">
 
 ### Sobre mim
 
