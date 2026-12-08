@@ -13,7 +13,13 @@
   <text x="116" y="78" font-family="'Courier Prime', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" letter-spacing="3" fill="#8b949e">ENGENHARIA DA COMPUTAÇÃO · FACENS</text>
   <text x="62" y="168" font-family="Fraunces, Georgia, 'Times New Roman', serif" font-size="76" font-weight="600" fill="#e6edf3">Murilo Quevedo</text>
   <text x="64" y="222" font-family="'Courier Prime', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#e3b341">&gt; back-end com Java em formação_</text>
-  <g font-family="'Courier Prime', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#6e7681" text-anchor="end">
-    <text x="1136" y="246">estágio em desenvolvimento de software</text>
+
+  <g font-family="'Courier Prime', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">
+    <rect x="800" y="78" width="336" height="150" rx="8" fill="#161b22" stroke="#30363d"/>
+    <circle cx="822" cy="98" r="5" fill="#9a3324"/><circle cx="840" cy="98" r="5" fill="#30363d"/><circle cx="858" cy="98" r="5" fill="#30363d"/>
+    <line x1="800" y1="116" x2="1136" y2="116" stroke="#30363d"/>
+    <text x="822" y="146" fill="#8b949e">foco<tspan x="912" fill="#e6edf3">back-end</tspan></text>
+    <text x="822" y="174" fill="#8b949e">estudo<tspan x="912" fill="#e6edf3">Java · Spring Boot</tspan></text>
+    <text x="822" y="202" fill="#8b949e">busca<tspan x="912" fill="#e3b341">estágio em dev</tspan></text>
   </g>
 </svg>
