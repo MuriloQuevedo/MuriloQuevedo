@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Murilo Quevedo</title>
+  <desc id="d">Engenharia da Computação na FACENS. Back-end com Java em formação.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#ece3d0" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" fill="#14120e"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  <rect x="24" y="24" width="1152" height="252" fill="none" stroke="#b08d46" stroke-opacity="0.5"/>
+  <line x1="64" y1="72" x2="104" y2="72" stroke="#9a3324" stroke-width="3"/>
+  <text x="116" y="78" font-family="'Courier Prime', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" letter-spacing="3" fill="#a9987c">ENGENHARIA DA COMPUTAÇÃO · FACENS</text>
+  <text x="62" y="168" font-family="Fraunces, Georgia, 'Times New Roman', serif" font-size="76" font-weight="600" fill="#ece3d0">Murilo Quevedo</text>
+  <text x="64" y="222" font-family="'Courier Prime', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#d2af66">&gt; back-end com Java em formação_</text>
+  <g font-family="'Courier Prime', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#6e624d" text-anchor="end">
+    <text x="1136" y="246">estágio em desenvolvimento de software</text>
+  </g>
+  <text x="1136" y="190" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="120" font-weight="700" fill="#d2af66" fill-opacity="0.9" text-anchor="end">M</text>
+</svg>
