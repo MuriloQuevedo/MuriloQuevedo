@@ -28,4 +28,4 @@ na faculdade      C · C++ · Python
 
 ---
 
-<sub>Este perfil é atualizado conforme os projetos ficam prontos. A paleta (tinta, papel e latão) vem do meu site de análises e será a mesma do meu portfólio.</sub>
+<sub>Este perfil é atualizado conforme os projetos ficam prontos.</sub>
